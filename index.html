@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<!--
+
+      .                      .
+    .:'    .            .    ':.
+   /:    .:'            ':.    :\
+  .:'    /:              :\    ':.
+  ':.    ':.    .::.    .:'    .:'
+    '::..  '::.:S##S:.::'  ..::'
+        ''::..?#@@@@#?..::''
+    ...::::::S#@$$$$@#S::::::...
+  .:''   ..::?#@@@@@@#?::..   '':.
+ /'    .:'' .:S#@??@#S:. '':.    '\
+:'    /'   /'  '?##?'  '\   '\    ':
+.     :    :     ''     :    :     .
+      '.   '.          .'   .'
+
+  331PHANTOM // OMEGA PROTOCOL
+  Здесь нет ссылок. Смотри, как бьётся сердце паука.
+  Два слова (через нижнее подчёркивание) откроют врата: /<слово1_слово2>/
+-->
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>331Phantom</title>
+<style>
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 16px;
+    background: #020202; color: #c8c8c8;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex; flex-direction: column; align-items: center;
+    min-height: 100vh;
+  }
+  body::after {
+    content: ""; position: fixed; inset: 0; pointer-events: none;
+    background: repeating-linear-gradient(0deg, rgba(0,0,0,0.22) 0px, rgba(0,0,0,0.22) 1px, transparent 1px, transparent 3px);
+  }
+  .wrap { width: 100%; max-width: 680px; margin: auto; }
+  .hdr { color: #660000; font-size: 12px; letter-spacing: 2px; text-align: center; margin-bottom: 6px; }
+  h1 {
+    color: #e60000; text-align: center; font-size: clamp(22px, 6vw, 32px);
+    letter-spacing: 4px; margin: 0 0 14px;
+    text-shadow: 0 0 12px rgba(230, 0, 0, 0.55);
+  }
+  pre.spider {
+    color: #cc0000; text-align: center;
+    font-size: clamp(9px, 2.5vw, 14px); line-height: 1.15;
+    margin: 0 auto 18px; overflow-x: hidden;
+    transition: color 0.08s, text-shadow 0.08s;
+  }
+  .verses {
+    border: 1px solid #3a0000; background: rgba(15, 0, 0, 0.45);
+    padding: 16px; margin-bottom: 20px; font-size: 14px; line-height: 1.65;
+  }
+  .verses p { margin: 0 0 12px; }
+  .verses p:last-child { margin-bottom: 0; }
+  .term {
+    border: 1px solid #2b2b2b; background: #070707; padding: 16px;
+  }
+  .row { display: flex; gap: 8px; flex-wrap: wrap; }
+  input {
+    flex: 1; min-width: 200px; background: #000; border: 1px solid #4d0000;
+    color: #ff3333; padding: 12px; font-family: inherit; font-size: 15px; outline: none;
+  }
+  input:focus { border-color: #cc0000; }
+  button {
+    background: #660000; color: #fff; border: 1px solid #b30000;
+    padding: 12px 20px; font-family: inherit; font-weight: bold;
+    cursor: pointer; letter-spacing: 1px;
+  }
+  button:hover { background: #990000; }
+  pre#o {
+    margin: 14px 0 0; white-space: pre-wrap; word-break: break-word;
+    font-size: 13px; line-height: 1.5; color: #777; min-height: 20px;
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="hdr">NODE // 331.PHANTOM [OMEGA // ZERO-TRACE]</div>
+  <h1>331PHANTOM</h1>
+  <pre id="sp" class="spider">      .                      .
+    .:'    .            .    ':.
+   /:    .:'            ':.    :\
+  .:'    /:              :\    ':.
+  ':.    ':.    .::.    .:'    .:'
+    '::..  '::.:S##S:.::'  ..::'
+        ''::..?#@@@@#?..::''
+    ...::::::S#@$$$$@#S::::::...
+  .:''   ..::?#@@@@@@#?::..   '':.
+ /'    .:'' .:S#@??@#S:. '':.    '\
+:'    /'   /'  '?##?'  '\   '\    ':
+.     :    :     ''     :    :     .
+      '.   '.          .'   .'</pre>
+  <div class="verses">
+    <p>Сторож у ворот лжёт и ведёт в сладкий капкан. Не верь табличке на входе — слушай, как бьётся моё сердце: короткие и длинные вспышки назовут путь.</p>
+    <p>Внутри врат найдёшь семя. Его отпечаток отрубит лишнее и откроет колыбель голоса, невидимую для глаз.</p>
+    <p>В голосе не верь тому, что нарисовано на виду. Слушай ультразвук: на сколько сэмплов отстаёт правое ухо, а в самом хвосте файла прочти имена двух теней.</p>
+    <p>Подписи внутри теней — ложь. Сложи их тьму на тьму, поверни вторую по стрелке на число разрыва и взгляни на кровавое лицо слева.</p>
+    <p>Слей истину лица и число разрыва через прямую черту (истина|число) и неси в час, когда паук не спит по Гринвичу.</p>
+  </div>
+  <div class="term">
+    <div class="row">
+      <input id="k" type="text" placeholder="истина|число" autocomplete="off">
+      <button id="b">ДЁРНУТЬ НИТЬ</button>
+    </div>
+    <pre id="o">[ ОЖИДАНИЕ СОСТАВНОГО КЛЮЧА ]</pre>
+  </div>
+</div>
+<script>eval(new TextDecoder().decode(Uint8Array.from(atob("CihmdW5jdGlvbigpewogIGNvbnN0IF9kID0geyJzIjogIktBM2xscnlQa2VUYllUT04yVEx3VlE9PSIsICJpIjogIkNnNVZCalduYnkrUnArbTMiLCAiYyI6ICJTMnFOc09DSm5YYXhkOFZYaDNaNnpEU0dnR1hWS3F6QllPRnR4WUFNOGRXVTQwbVI0Vk12cGZKR204eTV1cWlkZ3NoQVpIUnJzcTduZXpnTnVsR3lTQW9XNWVwekoxeVZpNGUwM0JOQThITHlTTCs3NzV4My9CZEoreWV1SjZmSTRLbG5XQXRTQXYyTWUwY0lmS0tRYVpnZkpYZmJ6Y0VKbnhyRFRiakhQV1pSWnVBSTlWZFRsNU56UlZMMjZiNHdaZXVKcGZYVFhuSEVvamtFTkZ4YkpsNEM1VmRqUlFRZGd3ZUdtV2lVemdYL3BxQ3RWUnRYSlc5cFIzb1RVUWFoVnNFWm9FZjhTV2VGaXhBdU5xaTlMZC9VbTJMMVBxSzdMNmF0SEltRlFvNXlVb2RyYzlvbkpuNng3Wk9vTEVwdTdGUE1lRExMMGo0UVBEbWp0SmZWV0RYNGJoREh3SWl5V0t3ZE1BRVQvSXVpRlpCWWlaM21Gd0pHTzRDVXRuTkkxQlVjcmFCRVlsbUNOZmdUSmVORW4zaFhtdkM0TTVaa2U2V2JqSFMyYVF5d1ZvOUljbE03TVZGSUZLTHovcnhBY0N5ajlGeUVNZFdmUHJkekc0eW5XNVRDWmRPbk8rWGpzU0E5UWt2YVU1SlJzUjBDNkRFK0xtMmRjZU5jZnVMSG5JWWtEL2lOQ3duckVtWmpLTXNyRGtVOGZGSVdHVmZ2NXptNHlFT2lYTGNiNUVOWHhtcHNzdFp0dG1yWE5NemJ3Um9nYnpXNEI0SUdTOFQwZ1NpOFBOb2tYNCtkK0w2QlYwcU5pdWVlNkk5MW03RWFTMFN6OWU5elJUbWZIcnhkQnRXdnZEanMyd0RodnhrckxSdzRRYk4vcDlDVFVCakFPV29LNXdNYlNJdE5jeUY1SUtYY0ZCL3lveEU2V3c4bU1yam9POHY1c3FCM2NRcVAyc25oWk9jNWRVV0g0dmF5Rmc9PSJ9OwogIGNvbnN0IF90cmFwcyA9IFsia2V5OiBwaGFudG9tLTg4IiwgInBoYW50b20tODgiLCAiZGVhZHJpbmctMzMxIiwgImRlYWRyaW5nLTMzMXw5MCIsICJ3aWRvdy05MCIsICJhcmFjaG5lMzMxIl07CiAgY29uc3QgaW5wID0gZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImsiKTsKICBjb25zdCBidG4gPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYiIpOwogIGNvbnN0IG91dCA9IGRvY3VtZW50LmdldEVsZW1lbnRCeUlkKCJvIik7CiAgY29uc3Qgc3AgPSBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgic3AiKTsKCiAgLy8g0JzQvtGA0LfRj9C90LrQsCAiTU9SU0UgR0FURSI6CiAgLy8gTSgtLSkgTygtLS0pIFIoLi0uKSBTKC4uLikgRSguKSBb0L/QsNGD0LfQsF0gRygtLS4pIEEoLi0pIFQoLSkgRSguKQogIGNvbnN0IHNlcSA9IFsKICAgIDMsMCwzLDAsMCwwLCAzLDAsMywwLDMsMCwwLDAsIDEsMCwzLDAsMSwwLDAsMCwgMSwwLDEsMCwxLDAsMCwwLCAxLDAsMCwwLDAsMCwKICAgIDMsMCwzLDAsMSwwLDAsMCwgMSwwLDMsMCwwLDAsIDMsMCwwLDAsIDEsMCwwLDAsMCwwLDAsMAogIF07CiAgbGV0IGlkeCA9IDA7CiAgc2V0SW50ZXJ2YWwoKCkgPT4gewogICAgY29uc3QgdiA9IHNlcVtpZHggJSBzZXEubGVuZ3RoXTsKICAgIGlmKHYgPiAwKXsKICAgICAgc3Auc3R5bGUuY29sb3IgPSAiI2ZmMmEyYSI7CiAgICAgIHNwLnN0eWxlLnRleHRTaGFkb3cgPSAiMCAwIDE4cHggI2ZmMDAwMCI7CiAgICB9IGVsc2UgewogICAgICBzcC5zdHlsZS5jb2xvciA9ICIjM2EwNTA1IjsKICAgICAgc3Auc3R5bGUudGV4dFNoYWRvdyA9ICJub25lIjsKICAgIH0KICAgIGlkeCsrOwogIH0sIDI0MCk7CgogIGZ1bmN0aW9uIGI2NChzKXsgcmV0dXJuIFVpbnQ4QXJyYXkuZnJvbShhdG9iKHMpLCBjID0+IGMuY2hhckNvZGVBdCgwKSk7IH0KCiAgYXN5bmMgZnVuY3Rpb24gcnVuKCl7CiAgICBsZXQgdiA9IChpbnAudmFsdWUgfHwgIiIpLm5vcm1hbGl6ZSgiTkZDIikudG9Mb3dlckNhc2UoKS50cmltKCkucmVwbGFjZSgvXHMrL2csICIgIikucmVwbGFjZSgvXC4rJC8sICIiKS50cmltKCk7CiAgICBpZighdikgcmV0dXJuOwogICAgb3V0LnN0eWxlLmNvbG9yID0gIiM4ODgiOwogICAgb3V0LnRleHRDb250ZW50ID0gIlsg0J/QoNCe0JLQldCg0JrQkCDQndCY0KLQmC4uLiBdIjsKCiAgICBpZihfdHJhcHMuaW5jbHVkZXModikgfHwgdi5pbmNsdWRlcygiZGVhZHJpbmciKSB8fCB2LmluY2x1ZGVzKCJwaGFudG9tLTg4IikpewogICAgICBsb2NhbFN0b3JhZ2Uuc2V0SXRlbSgicDMzMV9vbWVnYV90cmFwIiwgIjEiKTsKICAgIH0KICAgIGlmKGxvY2FsU3RvcmFnZS5nZXRJdGVtKCJwMzMxX29tZWdhX3RyYXAiKSA9PT0gIjEiKXsKICAgICAgb3V0LnN0eWxlLmNvbG9yID0gIiNmZjJhMmEiOwogICAgICBvdXQudGV4dENvbnRlbnQgPSAiWyDQo9CX0JXQmyDQoNCQ0JfQkdCb0J7QmtCY0KDQntCS0JDQnSA6OiDQodCY0JzQo9Cb0K/QptCY0K8gXVxu0J/QvtC30LTRgNCw0LLQu9GP0LXQvCEg0JLRiyDQv9GA0L7RiNC70LggMzMxUGhhbnRvbS5cbtCS0LDRiCDQutC+0LQ6IFRSQVAtQ0FVR0hULUlOLUFCWVNTLTAwMFxuKNCS0Ysg0L/QvtC/0LDQu9C4INCyINC60LDQv9C60LDQvS4g0J7Rh9C40YHRgtC40YLQtSDQtNCw0L3QvdGL0LUg0YHQsNC50YLQsCDQsiDQsdGA0LDRg9C30LXRgNC1INC4INC40YnQuNGC0LUg0LjRgdGC0LjQvdC90YvQuSDRgdC70LXQtC4pIjsKICAgICAgcmV0dXJuOwogICAgfQoKICAgIGNvbnN0IG5vdyA9IG5ldyBEYXRlKCk7CiAgICBjb25zdCBtaW5zID0gbm93LmdldFVUQ0hvdXJzKCkgKiA2MCArIG5vdy5nZXRVVENNaW51dGVzKCk7CiAgICBpZighKG1pbnMgPj0gMjExICYmIG1pbnMgPCAyMTkpKXsKICAgICAgb3V0LnN0eWxlLmNvbG9yID0gIiNjYzU1MDAiOwogICAgICBvdXQudGV4dENvbnRlbnQgPSAiWyDQntCo0JjQkdCa0JAg0KTQkNCX0Ksg0JLQoNCV0JzQldCd0JggXVxu0KPQt9C10LsgMzMxINGB0L/QuNGCLiDQktC+0LfQstGA0LDRidCw0LnRgdGPINCyINC10LPQviDRh9Cw0YEg0L/QviDQk9GA0LjQvdCy0LjRh9GDICgwMzozMeKAkzAzOjM5IFVUQykuIjsKICAgICAgcmV0dXJuOwogICAgfQoKICAgIHRyeSB7CiAgICAgIGNvbnN0IGVuYyA9IG5ldyBUZXh0RW5jb2RlcigpOwogICAgICBjb25zdCBiYXNlS2V5ID0gYXdhaXQgY3J5cHRvLnN1YnRsZS5pbXBvcnRLZXkoInJhdyIsIGVuYy5lbmNvZGUodiksICJQQktERjIiLCBmYWxzZSwgWyJkZXJpdmVLZXkiXSk7CiAgICAgIGNvbnN0IGFlc0tleSA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZGVyaXZlS2V5KAogICAgICAgIHsgbmFtZTogIlBCS0RGMiIsIHNhbHQ6IGI2NChfZC5zKSwgaXRlcmF0aW9uczogNjUwMDAwLCBoYXNoOiAiU0hBLTI1NiIgfSwKICAgICAgICBiYXNlS2V5LAogICAgICAgIHsgbmFtZTogIkFFUy1HQ00iLCBsZW5ndGg6IDI1NiB9LAogICAgICAgIGZhbHNlLAogICAgICAgIFsiZGVjcnlwdCJdCiAgICAgICk7CiAgICAgIGNvbnN0IGRlYyA9IGF3YWl0IGNyeXB0by5zdWJ0bGUuZGVjcnlwdCh7IG5hbWU6ICJBRVMtR0NNIiwgaXY6IGI2NChfZC5pKSB9LCBhZXNLZXksIGI2NChfZC5jKSk7CiAgICAgIG91dC5zdHlsZS5jb2xvciA9ICIjMDBmZjY2IjsKICAgICAgb3V0LnRleHRDb250ZW50ID0gbmV3IFRleHREZWNvZGVyKCkuZGVjb2RlKGRlYyk7CiAgICB9IGNhdGNoKGUpIHsKICAgICAgb3V0LnN0eWxlLmNvbG9yID0gIiNiMzAwMDAiOwogICAgICBvdXQudGV4dENvbnRlbnQgPSAiWyDQoNCQ0JfQoNCr0JIg0J3QmNCi0JggOjog0KHQntCh0KLQkNCS0J3QntCZINCa0JvQrtCnINCd0JXQktCV0KDQldCdIF0iOwogICAgfQogIH0KICBidG4uYWRkRXZlbnRMaXN0ZW5lcigiY2xpY2siLCBydW4pOwogIGlucC5hZGRFdmVudExpc3RlbmVyKCJrZXlkb3duIiwgZSA9PiB7IGlmKGUua2V5ID09PSAiRW50ZXIiKSBydW4oKTsgfSk7Cn0pKCk7Cg=="),c=>c.charCodeAt(0))));</script>
+</body>
+</html>
